@@ -1,0 +1,155 @@
+[
+  {
+    "title": "Degradation analysis and tanks-in-series modeling of lithium-ion batteries with state of health-adaptive charging strategies",
+    "authors": "Li, X.; Yu, D.; Vilsen, S. B.; Jindal, P.; Subramanian, V. R.; Stroe, D. I.",
+    "year": 2026,
+    "venue": "eTransportation, 28, 100561",
+    "kind": "journal",
+    "doi": "10.1016/j.etran.2026.100561",
+    "status": "Published"
+  },
+  {
+    "title": "A novel method of EIS application in online fault diagnosis of high-temperature PEMFC with CNN",
+    "authors": "Yu, D.; Li, X.; Araya, S. S.; Sahlin, S. L.; Zhou, F.; Liso, V.",
+    "year": 2025,
+    "venue": "Journal of Power Sources, 639, 236663",
+    "kind": "journal",
+    "doi": "10.1016/j.jpowsour.2025.236663",
+    "status": "Published"
+  },
+  {
+    "title": "Online fault detection and isolation of PEMFC based on EIS and data-driven methods: Feasibility study and prospects",
+    "authors": "Yu, D.; Li, X.; Zhou, F.; Araya, S. S.; Sahlin, S. L.; Subramanian, V. R.; Liso, V.",
+    "year": 2025,
+    "venue": "Journal of Power Sources, 641, 236915",
+    "kind": "journal",
+    "doi": "10.1016/j.jpowsour.2025.236915",
+    "status": "Published"
+  },
+  {
+    "title": "Robust remaining useful lifetime prediction for lithium-ion batteries with dual Gaussian process regression-based ensemble strategies on limited sample data",
+    "authors": "Li, X.; Yu, D.; Vilsen, S. B.; Subramanian, V. R.; Stroe, D. I.",
+    "year": 2025,
+    "venue": "IEEE Transactions on Transportation Electrification, 11(2), 6279–6290; first online 2024",
+    "kind": "journal",
+    "doi": "10.1109/TTE.2024.3504743",
+    "status": "Published"
+  },
+  {
+    "title": "Data-driven diagnosis of high temperature PEM fuel cells based on the electrochemical impedance spectroscopy: Robustness improvement and evaluation",
+    "authors": "Yu, D.; Li, X.; Araya, S. S.; Sahlin, S. L.; Liso, V.",
+    "year": 2024,
+    "venue": "Journal of Energy Chemistry, 96, 544–558",
+    "kind": "journal",
+    "doi": "10.1016/j.jechem.2024.05.014",
+    "status": "Published"
+  },
+  {
+    "title": "Accuracy comparison and improvement for state of health estimation of lithium-ion battery based on random partial recharges and feature engineering",
+    "authors": "Li, X.; Yu, D.; Vilsen, S. B.; Stroe, D. I.",
+    "year": 2024,
+    "venue": "Journal of Energy Chemistry, 92, 591–604",
+    "kind": "journal",
+    "doi": "10.1016/j.jechem.2024.01.037",
+    "status": "Published"
+  },
+  {
+    "title": "Study on the role of Fe species and acid sites in NH3-SCR over the Fe-based zeolites",
+    "authors": "Yu, D.; Wang, P.; Li, X.; Zhao, H.; Lv, X.",
+    "year": 2023,
+    "venue": "Fuel, 336, 126759",
+    "kind": "journal",
+    "doi": "10.1016/j.fuel.2022.126759",
+    "status": "Published"
+  },
+  {
+    "title": "The development of machine learning-based remaining useful life prediction for lithium-ion batteries",
+    "authors": "Li, X.; Yu, D.; Vilsen, S. B.; Stroe, D. I.",
+    "year": 2023,
+    "venue": "Journal of Energy Chemistry, 82, 103–121",
+    "kind": "journal",
+    "doi": "10.1016/j.jechem.2023.03.026",
+    "status": "Published"
+  },
+  {
+    "title": "Physics-Guided Machine Learning Surrogates for Performance Modelling of Alkaline Electrolyzer Systems",
+    "authors": "Yu, D.; Olguín Godoy, V.; Blaabjerg, F.",
+    "year": 2026,
+    "venue": "2026 Energy Conversion Congress & Expo Europe (ECCE Europe)",
+    "kind": "conference",
+    "doi": "",
+    "status": "Listed in supplied CV"
+  },
+  {
+    "title": "Physics-Guided Machine Learning Models for Real-Time Digital Twin Modeling of PEM Water Electrolyzer Systems",
+    "authors": "Yu, D.; Olguín Godoy, V.; Liso, V.; Blaabjerg, F.",
+    "year": 2026,
+    "venue": "2026 IEEE 22nd International Power Electronics and Motion Control Conference (PEMC)",
+    "kind": "conference",
+    "doi": "",
+    "status": "Listed in supplied CV"
+  },
+  {
+    "title": "A General Physics-Guided Data-Driven Methodology for Digital Twins of Alkaline Water Electrolyzers",
+    "authors": "Yu, D.; Olguín Godoy, V.; Blaabjerg, F.",
+    "year": 2026,
+    "venue": "2026 International Zhejiang Power Electronics Conference (ZPEC)",
+    "kind": "conference",
+    "doi": "",
+    "status": "Listed in supplied CV"
+  },
+  {
+    "title": "Online Diagnosis of PEMFC Based on Machine Learning Methods and EIS",
+    "authors": "Yu, D.; Li, X.; Liso, V.",
+    "year": 2025,
+    "venue": "ECS Meeting Abstracts, MA2025-02, 3490",
+    "kind": "conference",
+    "doi": "",
+    "status": "Published"
+  },
+  {
+    "title": "Equivalent Circuit Model Analysis for Data-Driven Oriented Diagnosis of High-Level CO in HT-PEMFC with EIS",
+    "authors": "Yu, D.; Li, X.; Araya, S. S.; Sahlin, S. L.; Liso, V.",
+    "year": 2024,
+    "venue": "2024 IEEE Applied Power Electronics Conference and Exposition (APEC), 2972–2978",
+    "kind": "conference",
+    "doi": "10.1109/APEC48139.2024.10509264",
+    "status": "Published"
+  },
+  {
+    "title": "Online Data-driven Fault Detection for the HTPEM Fuel Cells based on EIS: Equivalent Electrical Circuit Model Analysis",
+    "authors": "Yu, D.; Li, X.; Araya, S. S.; Sahlin, S. L.; Liso, V.",
+    "year": 2024,
+    "venue": "2024 IEEE 10th International Power Electronics and Motion Control Conference (IPEMC–ECCE Asia), 78–83",
+    "kind": "conference",
+    "doi": "10.1109/IPEMC-ECCEAsia60879.2024.10567661",
+    "status": "Published"
+  },
+  {
+    "title": "Diagnosis of PEMFC degradation based on electrochemical impedance spectroscopy: from laboratory characterization to online fault diagnosis",
+    "authors": "Yu, D.; Li, X.; Sahlin, S. L.; Blaabjerg, F.; Liso, V.",
+    "year": 2026,
+    "venue": "Renewable and Sustainable Energy Reviews",
+    "kind": "manuscript",
+    "doi": "",
+    "status": "Under revision"
+  },
+  {
+    "title": "Online detection of hydrogen crossover via impedance spectroscopy and machine learning",
+    "authors": "Yu, D.; Sharma, R.; Morgen, P.; Andersen, S. M.; Li, X.; Sahlin, S. L.; Zhou, F.; Liso, V.",
+    "year": 2026,
+    "venue": "Renewable Energy",
+    "kind": "manuscript",
+    "doi": "",
+    "status": "Under revision"
+  },
+  {
+    "title": "Application of Electrochemical Impedance Spectroscopy in Online Data-driven Diagnosis of a High-temperature Proton Exchange Membrane Fuel Cell",
+    "authors": "Yu, D.",
+    "year": 2026,
+    "venue": "PhD thesis, Aalborg University",
+    "kind": "thesis",
+    "doi": "",
+    "status": "Thesis"
+  }
+]

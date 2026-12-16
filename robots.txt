@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://danyudaisy.github.io/sitemap.xml
